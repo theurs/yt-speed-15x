@@ -1,0 +1,91 @@
+{
+  "extName": {
+    "message": "Playback Speed for YouTube"
+  },
+  "extDescription": {
+    "message": "Set a default playback speed on YouTube and remember custom speeds per video or page."
+  },
+  "actionTitle": {
+    "message": "Playback Speed"
+  },
+  "appTitle": {
+    "message": "Playback Speed"
+  },
+  "pageSectionTitle": {
+    "message": "This page"
+  },
+  "loadingText": {
+    "message": "Loading..."
+  },
+  "resetBtn": {
+    "message": "Reset"
+  },
+  "notYoutubeHint": {
+    "message": "Open a YouTube video to set a custom speed for that page."
+  },
+  "notOnYoutube": {
+    "message": "Not on YouTube"
+  },
+  "savedPrefix": {
+    "message": "Saved"
+  },
+  "savedForPage": {
+    "message": "Saved for this page"
+  },
+  "defaultPrefix": {
+    "message": "Default"
+  },
+  "usingDefault": {
+    "message": "Using default speed"
+  },
+  "defaultSectionTitle": {
+    "message": "Default speed"
+  },
+  "defaultSectionSub": {
+    "message": "For all new videos"
+  },
+  "shortsSectionTitle": {
+    "message": "Shorts default"
+  },
+  "shortsSectionSub": {
+    "message": "For all new Shorts"
+  },
+  "savedCount": {
+    "message": "Saved pages: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "clearBtn": {
+    "message": "Clear"
+  },
+  "hideSectionTitle": {
+    "message": "Hide elements"
+  },
+  "hideShortsFeed": {
+    "message": "Shorts in feeds"
+  },
+  "hideShortsButton": {
+    "message": "Shorts menu button"
+  },
+  "hideShortsTab": {
+    "message": "Shorts tab on channels"
+  },
+  "hidePostsSub": {
+    "message": "Community posts"
+  },
+  "hidePostsImages": {
+    "message": "Posts with images"
+  },
+  "hidePostsPolls": {
+    "message": "Polls and quizzes"
+  },
+  "hidePostsText": {
+    "message": "Text and other posts"
+  },
+  "hidePostsTab": {
+    "message": "Posts tab on channels"
+  }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="appTitle">Playback Speed</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="icon.svg" alt="" class="logo">
+        <span class="title" data-i18n="appTitle">Playback Speed</span>
+      </div>
+      <span id="activeBadge" class="badge">1.5×</span>
+    </header>
+
+    <section id="pageSection" class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title" data-i18n="pageSectionTitle">This page</div>
+          <div id="pageSubtitle" class="card-sub" data-i18n="loadingText">Loading...</div>
+        </div>
+        <button id="resetPageBtn" class="link-btn hidden" type="button" data-i18n="resetBtn">Reset</button>
+      </div>
+      <div id="pageSpeedGrid" class="grid"></div>
+      <div id="notYoutubeHint" class="empty-hint hidden" data-i18n="notYoutubeHint">
+        Open a YouTube video to set a custom speed for that page.
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title" data-i18n="defaultSectionTitle">Default speed</div>
+          <div class="card-sub" data-i18n="defaultSectionSub">For all new videos</div>
+        </div>
+      </div>
+      <div id="defaultSpeedGrid" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title" data-i18n="shortsSectionTitle">Shorts default</div>
+          <div class="card-sub" data-i18n="shortsSectionSub">For all new Shorts</div>
+        </div>
+      </div>
+      <div id="shortsSpeedGrid" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title" data-i18n="hideSectionTitle">Hide elements</div>
+        </div>
+      </div>
+
+      <div class="toggle-group">
+        <div class="group-label">Shorts</div>
+        <label class="toggle-row">
+          <span class="toggle-label" data-i18n="hideShortsFeed">Shorts in feeds</span>
+          <span class="switch">
+            <input type="checkbox" id="hideShortsFeed">
+            <span class="slider"></span>
+          </span>
+        </label>
+        <label class="toggle-row">
+          <span class="toggle-label" data-i18n="hideShortsButton">Shorts menu button</span>
+          <span class="switch">
+            <input type="checkbox" id="hideShortsButton">
+            <span class="slider"></span>
+          </span>
+        </label>
+        <label class="toggle-row">
+          <span class="toggle-label" data-i18n="hideShortsTab">Shorts tab on channels</span>
+          <span class="switch">
+            <input type="checkbox" id="hideShortsTab">
+            <span class="slider"></span>
+          </span>
+        </label>
+      </div>
+
+      <div class="toggle-group">
+        <div class="group-label" data-i18n="hidePostsSub">Community posts</div>
+        <label class="toggle-row">
+          <span class="toggle-label" data-i18n="hidePostsImages">Posts with images</span>
+          <span class="switch">
+            <input type="checkbox" id="hidePostsImages">
+            <span class="slider"></span>
+          </span>
+        </label>
+        <label class="toggle-row">
+          <span class="toggle-label" data-i18n="hidePostsPolls">Polls and quizzes</span>
+          <span class="switch">
+            <input type="checkbox" id="hidePostsPolls">
+            <span class="slider"></span>
+          </span>
+        </label>
+        <label class="toggle-row">
+          <span class="toggle-label" data-i18n="hidePostsText">Text and other posts</span>
+          <span class="switch">
+            <input type="checkbox" id="hidePostsText">
+            <span class="slider"></span>
+          </span>
+        </label>
+        <label class="toggle-row">
+          <span class="toggle-label" data-i18n="hidePostsTab">Posts tab on channels</span>
+          <span class="switch">
+            <input type="checkbox" id="hidePostsTab">
+            <span class="slider"></span>
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <footer id="footerBar" class="footer hidden">
+      <span id="savedCountText"></span>
+      <button id="clearAllBtn" class="link-btn danger" type="button" data-i18n="clearBtn">Clear</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Built archives
+yt15pub.zip
+yt15priv.zip
+
+# Temporary build folders
+_tmp_pub/
+_tmp_priv/
