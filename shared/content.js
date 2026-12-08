@@ -89,6 +89,7 @@
     html[data-yt-hide-posts-text="1"] [data-yt-post-kind="text"],
     html[data-yt-hide-posts-images="1"][data-yt-hide-posts-polls="1"][data-yt-hide-posts-text="1"] ytd-rich-section-renderer:has(ytd-post-renderer, ytd-backstage-post-renderer, ytd-backstage-post-thread-renderer),
     html[data-yt-hide-posts-images="1"][data-yt-hide-posts-polls="1"][data-yt-hide-posts-text="1"] ytm-rich-section-renderer:has(ytm-post-renderer, ytm-backstage-post-renderer),
+    ytd-browse[page-subtype="subscriptions"] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer:not([is-shorts])):not(:has(ytd-post-renderer, ytd-backstage-post-renderer, ytd-backstage-post-thread-renderer)),
     [data-yt-empty-post-shelf="1"] {
       display: none !important;
     }
